@@ -1,0 +1,14 @@
+Chicken 10
+Beer -2
+Tanghulu 3
+CupNoodles 2
+PorkBoneSoup 15
+CupRice 5
+Jajangmyeon 12
+CafeteriaMeal 11
+Pasta 13
+Pizza 7
+Hamburger 8
+Sandwich 8
+Yogurt 4
+Bibimbap 10
